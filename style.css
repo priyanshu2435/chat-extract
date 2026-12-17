@@ -1,0 +1,53 @@
+/* Custom Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(51, 65, 85, 0.8);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.5);
+}
+
+/* Chat bubble aesthetics */
+.chat-bubble {
+  position: relative;
+  transition: all 0.15s ease-in-out;
+}
+.chat-bubble:hover {
+  transform: translateY(-1px);
+}
+
+/* WhatsApp media highlight */
+.media-tag {
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  color: #fbbf24;
+}
+
+/* System message pill */
+.system-msg {
+  background: rgba(51, 65, 85, 0.5);
+  border: 1px solid rgba(71, 85, 105, 0.4);
+  color: #94a3b8;
+}
+
+/* Dropzone dragover effect */
+.drag-active {
+  border-color: #10b981 !important;
+  background-color: rgba(16, 185, 129, 0.08) !important;
+}
+
+/* Text highlight for search */
+mark.search-highlight {
+  background-color: rgba(251, 191, 36, 0.4);
+  color: #fef08a;
+  padding: 0.1em 0.25em;
+  border-radius: 3px;
+}
